@@ -1,0 +1,1 @@
+Place a 'low_ammo.wav' audio file in this directory and add it to the Xcode target's bundle resources. The file should be a short beep/alert sound audible at arms' length outdoors.

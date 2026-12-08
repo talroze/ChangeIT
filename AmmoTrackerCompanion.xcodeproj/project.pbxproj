@@ -1,0 +1,505 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03860B3D09DA5ACC0BF46C9B /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC78F10E730B7ED6945520BE /* AppViewModel.swift */; };
+		24FAD90D4027F877BB5AA90F /* AppMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBE1292EB72FF12C22DB4F8C /* AppMode.swift */; };
+		29FC196220981EC253AC3D54 /* GestureModelStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AACB30CBA18FB20040F2C765 /* GestureModelStore.swift */; };
+		2DFDC77E093905ACDB5E9FF8 /* AmmoTrackerCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81548B9DC73D8E30EE316A72 /* AmmoTrackerCompanionApp.swift */; };
+		40C89D7E9B7C5208D8D00595 /* AmmoTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761EE114215929CE41B3FDF5 /* AmmoTrackerApp.swift */; };
+		4D8A5CD9FCF959205C9841C6 /* ShotTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF94F94BB8EA6F0971E11A12 /* ShotTimerView.swift */; };
+		620A3854C466398DD67CC80F /* PhoneSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC5D13B3435DA8C23A1EB736 /* PhoneSync.swift */; };
+		7267B0999121E43E13DFE143 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C0798A33C2272F47176462 /* SplashView.swift */; };
+		74068DF813DE5D46AF41E2FD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE34490CD5FB4529A9884B8E /* Assets.xcassets */; };
+		74E528393ED308CCA2B1D236 /* GestureModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE623117D8545B29AE3D09A9 /* GestureModel.swift */; };
+		7BCA5AC7DFBD918D70179B0B /* AlertCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E1DC0B2BCA04BA0F5D2EB6 /* AlertCoordinator.swift */; };
+		8050F2231A7667F8CF6B6B40 /* ShotAudioDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED482B29AA0E57FD5DC04155 /* ShotAudioDetector.swift */; };
+		8AF6EF069F858840606AA183 /* AmmoTrackerWatch.app in Embed Dependencies */ = {isa = PBXBuildFile; fileRef = FB8CB34382C8FA4BA3ACF96A /* AmmoTrackerWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8E7346CE162365E582577877 /* CounterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1D0CF2FDA0BEDDFE72B3CE /* CounterView.swift */; };
+		A0D4282903164E9D1145BF3C /* TimerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A069FF7D6B49F5DB33E4AC /* TimerSession.swift */; };
+		A6C2CBA96AF250D97161301B /* ShotDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54AA54E97330D668AB51E3B1 /* ShotDetector.swift */; };
+		A752B7CADCDB97E37A44D8AE /* TimerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A069FF7D6B49F5DB33E4AC /* TimerSession.swift */; };
+		B78CB5027E351E2C00C8FD13 /* MotionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D48EA0674F9AEFF8E72B768 /* MotionManager.swift */; };
+		C046B6E6BA7619B535B4EBE2 /* WristFlickDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81E6CA7536C5193D149CF1B6 /* WristFlickDetector.swift */; };
+		C91CA805AC1E72F856F450F9 /* ShotTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C7935B7D608492205FF1C30 /* ShotTimer.swift */; };
+		CC67CF041D043F653B3D5D7D /* ReloadDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DF4347B838EF7D820598A5A /* ReloadDetector.swift */; };
+		E2CD05D49C7F81AD74B0B94A /* SessionKeeper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DA0679C18B327CFEF33DBD5 /* SessionKeeper.swift */; };
+		EAEED24C9DADF1C97FA98F87 /* CalibrationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63663F893F7DBCB9E5234B56 /* CalibrationManager.swift */; };
+		F1AACA1FCAE26D1F70F1E29B /* CalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B347129C008C1E9213123588 /* CalibrationView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EE5EF34A51B76200633A1D32 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 92C2055391CD9D3ACCDE1CA7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0D60A25BDF5CE9FA05397AD3;
+			remoteInfo = AmmoTrackerWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2986432E6747D5A14A3BDA58 /* Embed Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				8AF6EF069F858840606AA183 /* AmmoTrackerWatch.app in Embed Dependencies */,
+			);
+			name = "Embed Dependencies";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0C7935B7D608492205FF1C30 /* ShotTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotTimer.swift; sourceTree = "<group>"; };
+		1DF4347B838EF7D820598A5A /* ReloadDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReloadDetector.swift; sourceTree = "<group>"; };
+		23C0798A33C2272F47176462 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		2D48EA0674F9AEFF8E72B768 /* MotionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionManager.swift; sourceTree = "<group>"; };
+		46BD6D75F3D502530328FC2C /* AmmoTrackerPhone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AmmoTrackerPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		54AA54E97330D668AB51E3B1 /* ShotDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotDetector.swift; sourceTree = "<group>"; };
+		5DA0679C18B327CFEF33DBD5 /* SessionKeeper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionKeeper.swift; sourceTree = "<group>"; };
+		63663F893F7DBCB9E5234B56 /* CalibrationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationManager.swift; sourceTree = "<group>"; };
+		66E1DC0B2BCA04BA0F5D2EB6 /* AlertCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertCoordinator.swift; sourceTree = "<group>"; };
+		761EE114215929CE41B3FDF5 /* AmmoTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmmoTrackerApp.swift; sourceTree = "<group>"; };
+		81548B9DC73D8E30EE316A72 /* AmmoTrackerCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmmoTrackerCompanionApp.swift; sourceTree = "<group>"; };
+		81E6CA7536C5193D149CF1B6 /* WristFlickDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WristFlickDetector.swift; sourceTree = "<group>"; };
+		AACB30CBA18FB20040F2C765 /* GestureModelStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureModelStore.swift; sourceTree = "<group>"; };
+		B347129C008C1E9213123588 /* CalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationView.swift; sourceTree = "<group>"; };
+		BBE1292EB72FF12C22DB4F8C /* AppMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMode.swift; sourceTree = "<group>"; };
+		CE34490CD5FB4529A9884B8E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DC78F10E730B7ED6945520BE /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		E5A069FF7D6B49F5DB33E4AC /* TimerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerSession.swift; sourceTree = "<group>"; };
+		ED1D0CF2FDA0BEDDFE72B3CE /* CounterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterView.swift; sourceTree = "<group>"; };
+		ED482B29AA0E57FD5DC04155 /* ShotAudioDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotAudioDetector.swift; sourceTree = "<group>"; };
+		FB8CB34382C8FA4BA3ACF96A /* AmmoTrackerWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AmmoTrackerWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC5D13B3435DA8C23A1EB736 /* PhoneSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSync.swift; sourceTree = "<group>"; };
+		FE623117D8545B29AE3D09A9 /* GestureModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureModel.swift; sourceTree = "<group>"; };
+		FF94F94BB8EA6F0971E11A12 /* ShotTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotTimerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2161DE53B6001AF7094CB299 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				46BD6D75F3D502530328FC2C /* AmmoTrackerPhone.app */,
+				FB8CB34382C8FA4BA3ACF96A /* AmmoTrackerWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		903F0E02313764B489BCE6D4 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				81548B9DC73D8E30EE316A72 /* AmmoTrackerCompanionApp.swift */,
+			);
+			name = iOS;
+			path = Companion/iOS;
+			sourceTree = "<group>";
+		};
+		D64BEA7A459B110C6DD0D927 = {
+			isa = PBXGroup;
+			children = (
+				E5F73F8CAE9F522B87F42BCC /* AmmoTracker */,
+				903F0E02313764B489BCE6D4 /* iOS */,
+				2161DE53B6001AF7094CB299 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E5F73F8CAE9F522B87F42BCC /* AmmoTracker */ = {
+			isa = PBXGroup;
+			children = (
+				66E1DC0B2BCA04BA0F5D2EB6 /* AlertCoordinator.swift */,
+				761EE114215929CE41B3FDF5 /* AmmoTrackerApp.swift */,
+				BBE1292EB72FF12C22DB4F8C /* AppMode.swift */,
+				DC78F10E730B7ED6945520BE /* AppViewModel.swift */,
+				CE34490CD5FB4529A9884B8E /* Assets.xcassets */,
+				63663F893F7DBCB9E5234B56 /* CalibrationManager.swift */,
+				B347129C008C1E9213123588 /* CalibrationView.swift */,
+				ED1D0CF2FDA0BEDDFE72B3CE /* CounterView.swift */,
+				FE623117D8545B29AE3D09A9 /* GestureModel.swift */,
+				AACB30CBA18FB20040F2C765 /* GestureModelStore.swift */,
+				2D48EA0674F9AEFF8E72B768 /* MotionManager.swift */,
+				FC5D13B3435DA8C23A1EB736 /* PhoneSync.swift */,
+				1DF4347B838EF7D820598A5A /* ReloadDetector.swift */,
+				5DA0679C18B327CFEF33DBD5 /* SessionKeeper.swift */,
+				ED482B29AA0E57FD5DC04155 /* ShotAudioDetector.swift */,
+				54AA54E97330D668AB51E3B1 /* ShotDetector.swift */,
+				0C7935B7D608492205FF1C30 /* ShotTimer.swift */,
+				FF94F94BB8EA6F0971E11A12 /* ShotTimerView.swift */,
+				23C0798A33C2272F47176462 /* SplashView.swift */,
+				E5A069FF7D6B49F5DB33E4AC /* TimerSession.swift */,
+				81E6CA7536C5193D149CF1B6 /* WristFlickDetector.swift */,
+			);
+			path = AmmoTracker;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0D60A25BDF5CE9FA05397AD3 /* AmmoTrackerWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A55C65F626CC22B621B43F10 /* Build configuration list for PBXNativeTarget "AmmoTrackerWatch" */;
+			buildPhases = (
+				0403DB20D07381E1BABD0057 /* Sources */,
+				5D65379B1F238AA35A589E02 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AmmoTrackerWatch;
+			packageProductDependencies = (
+			);
+			productName = AmmoTrackerWatch;
+			productReference = FB8CB34382C8FA4BA3ACF96A /* AmmoTrackerWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D2631E48235BEC74C37BD20F /* AmmoTrackerPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BAE17EABD471354BF4B69C7B /* Build configuration list for PBXNativeTarget "AmmoTrackerPhone" */;
+			buildPhases = (
+				811A583744C622829EEDB028 /* Sources */,
+				2986432E6747D5A14A3BDA58 /* Embed Dependencies */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D687552F757BE01A447F881C /* PBXTargetDependency */,
+			);
+			name = AmmoTrackerPhone;
+			packageProductDependencies = (
+			);
+			productName = AmmoTrackerPhone;
+			productReference = 46BD6D75F3D502530328FC2C /* AmmoTrackerPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		92C2055391CD9D3ACCDE1CA7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0D60A25BDF5CE9FA05397AD3 = {
+						DevelopmentTeam = ZVU8C889T7;
+						ProvisioningStyle = Automatic;
+					};
+					D2631E48235BEC74C37BD20F = {
+						DevelopmentTeam = ZVU8C889T7;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1E84C34F22836B133A346B99 /* Build configuration list for PBXProject "AmmoTrackerCompanion" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D64BEA7A459B110C6DD0D927;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2161DE53B6001AF7094CB299 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0D60A25BDF5CE9FA05397AD3 /* AmmoTrackerWatch */,
+				D2631E48235BEC74C37BD20F /* AmmoTrackerPhone */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5D65379B1F238AA35A589E02 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74068DF813DE5D46AF41E2FD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0403DB20D07381E1BABD0057 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BCA5AC7DFBD918D70179B0B /* AlertCoordinator.swift in Sources */,
+				40C89D7E9B7C5208D8D00595 /* AmmoTrackerApp.swift in Sources */,
+				24FAD90D4027F877BB5AA90F /* AppMode.swift in Sources */,
+				03860B3D09DA5ACC0BF46C9B /* AppViewModel.swift in Sources */,
+				EAEED24C9DADF1C97FA98F87 /* CalibrationManager.swift in Sources */,
+				F1AACA1FCAE26D1F70F1E29B /* CalibrationView.swift in Sources */,
+				8E7346CE162365E582577877 /* CounterView.swift in Sources */,
+				74E528393ED308CCA2B1D236 /* GestureModel.swift in Sources */,
+				29FC196220981EC253AC3D54 /* GestureModelStore.swift in Sources */,
+				B78CB5027E351E2C00C8FD13 /* MotionManager.swift in Sources */,
+				620A3854C466398DD67CC80F /* PhoneSync.swift in Sources */,
+				CC67CF041D043F653B3D5D7D /* ReloadDetector.swift in Sources */,
+				E2CD05D49C7F81AD74B0B94A /* SessionKeeper.swift in Sources */,
+				8050F2231A7667F8CF6B6B40 /* ShotAudioDetector.swift in Sources */,
+				A6C2CBA96AF250D97161301B /* ShotDetector.swift in Sources */,
+				C91CA805AC1E72F856F450F9 /* ShotTimer.swift in Sources */,
+				4D8A5CD9FCF959205C9841C6 /* ShotTimerView.swift in Sources */,
+				7267B0999121E43E13DFE143 /* SplashView.swift in Sources */,
+				A0D4282903164E9D1145BF3C /* TimerSession.swift in Sources */,
+				C046B6E6BA7619B535B4EBE2 /* WristFlickDetector.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		811A583744C622829EEDB028 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2DFDC77E093905ACDB5E9FF8 /* AmmoTrackerCompanionApp.swift in Sources */,
+				A752B7CADCDB97E37A44D8AE /* TimerSession.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D687552F757BE01A447F881C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0D60A25BDF5CE9FA05397AD3 /* AmmoTrackerWatch */;
+			targetProxy = EE5EF34A51B76200633A1D32 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2AC32F0CA659F6F957851E64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Companion/Phone-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.talroze.ammotracker;
+				PRODUCT_NAME = AmmoTrackerPhone;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3C0AF515E7B3CDD04C160E72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ZVU8C889T7;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		7B11007BA0D7C85A4FA1938B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Companion/Watch.entitlements;
+				INFOPLIST_FILE = "Companion/Watch-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.talroze.ammotracker.watchkitapp;
+				PRODUCT_NAME = AmmoTracker;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		CDE9F25A4E5D055AC1035429 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ZVU8C889T7;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		DAE85207834CD7A0764262EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Companion/Watch.entitlements;
+				INFOPLIST_FILE = "Companion/Watch-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.talroze.ammotracker.watchkitapp;
+				PRODUCT_NAME = AmmoTracker;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		E537A6421EA42EB0CE851B33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Companion/Phone-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.talroze.ammotracker;
+				PRODUCT_NAME = AmmoTrackerPhone;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1E84C34F22836B133A346B99 /* Build configuration list for PBXProject "AmmoTrackerCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDE9F25A4E5D055AC1035429 /* Debug */,
+				3C0AF515E7B3CDD04C160E72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A55C65F626CC22B621B43F10 /* Build configuration list for PBXNativeTarget "AmmoTrackerWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAE85207834CD7A0764262EA /* Debug */,
+				7B11007BA0D7C85A4FA1938B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BAE17EABD471354BF4B69C7B /* Build configuration list for PBXNativeTarget "AmmoTrackerPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E537A6421EA42EB0CE851B33 /* Debug */,
+				2AC32F0CA659F6F957851E64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 92C2055391CD9D3ACCDE1CA7 /* Project object */;
+}

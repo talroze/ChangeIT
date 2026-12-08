@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Ammo Tracker</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Ammo Tracker runs a workout session while you shoot so the app stays on screen and keeps counting with the wrist down. No health data is read.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Ammo Tracker runs a workout session while you shoot so the app stays on screen and keeps counting with the wrist down. Nothing is saved to Health.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>The shot timer listens for the range buzzer and the sound of each shot to time your splits. Audio is analysed live and never recorded or stored.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>This app uses motion sensors to detect shooting recoil and track ammunition count.</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	<key>WKApplication</key>
+	<true/>
+	<key>WKBackgroundModes</key>
+	<array>
+		<string>workout-processing</string>
+		<string>physical-therapy</string>
+	</array>
+	<key>WKCompanionAppBundleIdentifier</key>
+	<string>com.talroze.ammotracker</string>
+	<key>WKRunsIndependentlyOfCompanionApp</key>
+	<true/>
+</dict>
+</plist>

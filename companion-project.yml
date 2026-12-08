@@ -1,0 +1,79 @@
+# XcodeGen spec for installing AmmoTracker through the paired iPhone.
+# Generate with:  xcodegen generate --spec companion-project.yml
+# The watch target reuses the same sources as AmmoTracker.xcodeproj (simulator project).
+name: AmmoTrackerCompanion
+options:
+  deploymentTarget:
+    iOS: "26.0"
+    watchOS: "26.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: ZVU8C889T7
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "4"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  AmmoTrackerWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - path: AmmoTracker
+        excludes:
+          - ContentView.swift     # legacy, superseded by CounterView.swift
+          - "low_ammo*"           # empty placeholder; beep is synthesised in code
+          - Info.plist            # simulator project's plist (watch-only)
+    info:
+      path: Companion/Watch-Info.plist
+      properties:
+        CFBundleDisplayName: Ammo Tracker
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: com.talroze.ammotracker
+        WKRunsIndependentlyOfCompanionApp: true
+        # workout-processing: a workout session keeps the app frontmost (wrist raise / Always-On) with no time limit.
+        # physical-therapy: fallback extended runtime session (1 h, background only) if Health access is refused.
+        WKBackgroundModes: [workout-processing, physical-therapy]
+        NSHealthShareUsageDescription: Ammo Tracker runs a workout session while you shoot so the app stays on screen and keeps counting with the wrist down. No health data is read.
+        NSHealthUpdateUsageDescription: Ammo Tracker runs a workout session while you shoot so the app stays on screen and keeps counting with the wrist down. Nothing is saved to Health.
+        NSMotionUsageDescription: This app uses motion sensors to detect shooting recoil and track ammunition count.
+        NSMicrophoneUsageDescription: The shot timer listens for the range buzzer and the sound of each shot to time your splits. Audio is analysed live and never recorded or stored.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown]
+    entitlements:
+      path: Companion/Watch.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+    settings:
+      base:
+        PRODUCT_NAME: AmmoTracker
+        PRODUCT_BUNDLE_IDENTIFIER: com.talroze.ammotracker.watchkitapp
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "4"
+        SKIP_INSTALL: YES
+  AmmoTrackerPhone:
+    type: application
+    platform: iOS
+    sources:
+      - path: Companion/iOS
+      - path: AmmoTracker/TimerSession.swift   # shared session model
+    info:
+      path: Companion/Phone-Info.plist
+      properties:
+        CFBundleDisplayName: Ammo Tracker
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_NAME: AmmoTrackerPhone
+        PRODUCT_BUNDLE_IDENTIFIER: com.talroze.ammotracker
+        TARGETED_DEVICE_FAMILY: "1"
+    dependencies:
+      - target: AmmoTrackerWatch
+        embed: true
+        copy:
+          destination: productsDirectory
+          subpath: $(CONTENTS_FOLDER_PATH)/Watch
